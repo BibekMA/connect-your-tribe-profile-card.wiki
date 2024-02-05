@@ -17,7 +17,26 @@ Deze opdracht is done als:
 
 We hebben uitgelegd gekregen wat Node.JS is en zijn direct begonnen met het opzetten van Node.js op onze laptop
 
+ - Als eerst heb ik de instructies.md gescand en vervolgens de eerste paar stappen goed doornomen. 
+ - Als volgt heb ik de leertaak geforked/cloned in mijn VS code
+ - Om de node.js installatie af te maken had ik in mijn Terminal de NPM geïnstalleerd
+ - Daarnaast had ik ook mijn visite kaartje in het mapje Public gezet
+ - Als laats was ik een beetje aan het experimenteren met de files die in vieuws stonden 
 
-***SSSS
+Nu alls is opgezet kunnen we dinsdag verder met daadwerkelijk coderen. Als ik het goed heb begrepen krijgen we stap voor stap alles uitgelegd tijdens de les van morgen. 
+
+## Bouwen 
+
+We zijn nog niet begonnen met echt bouwen, maar ik heb wel een aantal nieuwe technieken geleerd
+
+### Terminal
+
+Om de terminal te openen heb je een schortcut in VS code. ``` Control ` ``` <br>
+Als je vervolgens de terminal weer te sluiten doe je dit  ``` control C ``` <br>
+
+Ook kun je een voorbeeld van je Visite kaartje openen: ``` NPM start ``` 
+Als die gestart is kun je vervolgens op de link klikken om naar het voorbeeld toe te gaan
+
+<img width="525" alt="Scherm­afbeelding 2024-02-05 om 16 55 05" src="https://github.com/BibekMA/connect-your-tribe-profile-card/assets/144009662/f8fc9567-b08c-4007-a1a4-652bc53d4c6f">
 
 
