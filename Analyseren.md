@@ -9,9 +9,9 @@ Deze opdracht is done als:
 
 # Wat gaan we aankomende sprint doen?
 
+We gaan aan de hand van Node.JS een visite kaartje en een Squadpage maken. 
+
 # Introductie Node.JS
 
-# Introductie JSON
 
-#
 
