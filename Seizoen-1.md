@@ -32,11 +32,19 @@ We zijn nog niet begonnen met echt bouwen, maar ik heb wel een aantal nieuwe tec
 ### Terminal
 
 Om de terminal te openen heb je een schortcut in VS code. ``` Control ` ``` <br>
-Als je vervolgens de terminal weer te sluiten doe je dit  ``` control C ``` <br>
+Als je vervolgens de terminal weer te sluiten doe je dit  ``` Control C ``` <br>
 
-Ook kun je een voorbeeld van je Visite kaartje openen: ``` NPM start ``` 
+Ook kun je een voorbeeld van je visite kaartje openen: ``` NPM start ``` 
 Als die gestart is kun je vervolgens op de link klikken om naar het voorbeeld toe te gaan
 
 <img width="525" alt="Scherm­afbeelding 2024-02-05 om 16 55 05" src="https://github.com/BibekMA/connect-your-tribe-profile-card/assets/144009662/f8fc9567-b08c-4007-a1a4-652bc53d4c6f">
+
+### Testen 
+
+Door middel van ``` NPM start ``` kreeg je te zien hoe je pagina eruit zag. Op het begin dacht ik problemen te hebben met het linken van de CSS files, alleen bleek het te zijn dat mijn CSS gewoon nog niet goed geschreven was waardoor de pagina er een beetje frapant uitzag. Voor de rest ging alles goed.
+
+### Evaluatie 
+
+We hebben heel wat informatie gekregen over Node.JS en het ziet er allemaal niet makkelijk uit, maar dit zelfde gevoel had ik ook aan het begin van het jaar toen ik HTML en CSS zag. Ik ben er daarom van overtuigd dat ik het uiteindelijk wel zal begrijpen, alleen zal dit vast niet makkelijk zijn 😣😄
 
 
