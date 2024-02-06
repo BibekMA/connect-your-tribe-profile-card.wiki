@@ -39,7 +39,15 @@ Als die gestart is kun je vervolgens op de link klikken om naar het voorbeeld to
 
 <img width="525" alt="Scherm­afbeelding 2024-02-05 om 16 55 05" src="https://github.com/BibekMA/connect-your-tribe-profile-card/assets/144009662/f8fc9567-b08c-4007-a1a4-652bc53d4c6f">
 
-### Testen 
+### Nodemon
+
+### { data }
+
+## Integreren
+
+### Cyclic
+
+## Testen 
 
 Door middel van ``` NPM start ``` kreeg je te zien hoe je pagina eruit zag. Op het begin dacht ik problemen te hebben met het linken van de CSS files, alleen bleek het te zijn dat mijn CSS gewoon nog niet goed geschreven was waardoor de pagina er een beetje frapant uitzag. Voor de rest ging alles goed.
 
