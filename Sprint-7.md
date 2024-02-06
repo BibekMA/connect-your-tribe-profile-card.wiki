@@ -43,6 +43,8 @@ Als die gestart is kun je vervolgens op de link klikken om naar het voorbeeld to
 
 ### { data }
 
+### profile card
+
 ## Integreren
 
 ### Cyclic
