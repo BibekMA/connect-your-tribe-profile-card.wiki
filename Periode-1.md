@@ -54,16 +54,12 @@ Toen ik de de site live wilden zetten kreeg ik een error over nodemon, blijkbaar
 
 <img width="251" alt="Scherm­afbeelding 2024-02-07 om 20 52 56" src="https://github.com/BibekMA/connect-your-tribe-profile-card/assets/144009662/93ea52e5-9cc5-40b5-96a3-0d22f5caf99f">
 
-
-
-
-### { data }
-
-### profile card
-
 ## Integreren
 
 ### Cyclic
+
+Ik heb de wesbite live gezet in cyclic
+https://clever-teal-slippers.cyclic.app
 
 ## Testen 
 
