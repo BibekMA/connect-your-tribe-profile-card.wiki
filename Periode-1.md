@@ -19,7 +19,7 @@ Nu alls is opgezet kunnen we dinsdag verder met daadwerkelijk coderen. Als ik he
 
 Als eerste heb ik een schets gemaakt voor de layout van de profile card. 
 
-![breakdown profile card 2](https://github.com/BibekMA/connect-your-tribe-profile-card/assets/144009662/2554f686-4081-49e3-bcde-c030b468938c)
+![20240207_204131](https://github.com/BibekMA/connect-your-tribe-profile-card/assets/144009662/cb94a863-11d3-46bb-8392-151178328289)
 
 ### breakdown profile card
 
