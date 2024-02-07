@@ -16,8 +16,13 @@ Nu alls is opgezet kunnen we dinsdag verder met daadwerkelijk coderen. Als ik he
 ## Ontwerpen
 
 ### layout 
+![Uploading breakdown profile card 2.jpg…]()
+
+Als eerst heb i
 
 ### breakdown profile card
+
+![layout profile card 2 ](https://github.com/BibekMA/connect-your-tribe-profile-card/assets/144009662/adbc68bf-8575-40f3-b38c-bc44b03c5035)
 
 ## Bouwen 
 
