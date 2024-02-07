@@ -17,12 +17,13 @@ Nu alls is opgezet kunnen we dinsdag verder met daadwerkelijk coderen. Als ik he
 
 ### layout 
 
+Als eerste heb ik een schets gemaakt voor de layout van de profile card. 
 
-![Uploading breakdown profile card 2.jpg…]()
-
-
+![breakdown profile card 2](https://github.com/BibekMA/connect-your-tribe-profile-card/assets/144009662/2554f686-4081-49e3-bcde-c030b468938c)
 
 ### breakdown profile card
+
+Hier staat de breakdown schets van de profile card. Onderin staat welke kleur voor wat staat. 
 
 ![layout profile card 2 ](https://github.com/BibekMA/connect-your-tribe-profile-card/assets/144009662/adbc68bf-8575-40f3-b38c-bc44b03c5035)
 
@@ -41,6 +42,20 @@ Als die gestart is kun je vervolgens op de link klikken om naar het voorbeeld to
 <img width="525" alt="Scherm­afbeelding 2024-02-05 om 16 55 05" src="https://github.com/BibekMA/connect-your-tribe-profile-card/assets/144009662/f8fc9567-b08c-4007-a1a4-652bc53d4c6f">
 
 ### Nodemon
+
+In onze code hebben we nodemon gedownload via de terminal. Met nademon hoef je niet elke keer je de terminal te stoppen en starten om je update te zien. Het werkt dus een beetje het zelfde als de live server, elke keer als je er iets veranderd in je code, verandert dat mee in je local host.
+
+ - als eerst heb ik nodemon geïnstalleerd via de terminal
+ - als volgt heb ik hem in mijn code gezet.
+
+Toen ik de de site live wilden zetten kreeg ik een error over nodemon, blijkbaar werkt nodemon niet in cyclic. Zo heb ik het opgelost 
+
+``` "dev": "nodemon server.js" ```
+
+<img width="251" alt="Scherm­afbeelding 2024-02-07 om 20 52 56" src="https://github.com/BibekMA/connect-your-tribe-profile-card/assets/144009662/93ea52e5-9cc5-40b5-96a3-0d22f5caf99f">
+
+
+
 
 ### { data }
 
