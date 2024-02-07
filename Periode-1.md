@@ -16,9 +16,11 @@ Nu alls is opgezet kunnen we dinsdag verder met daadwerkelijk coderen. Als ik he
 ## Ontwerpen
 
 ### layout 
+
+
 ![Uploading breakdown profile card 2.jpg…]()
 
-Als eerst heb i
+
 
 ### breakdown profile card
 
