@@ -13,6 +13,12 @@ We hebben uitgelegd gekregen wat Node.JS is en zijn direct begonnen met het opze
 
 Nu alls is opgezet kunnen we dinsdag verder met daadwerkelijk coderen. Als ik het goed heb begrepen krijgen we stap voor stap alles uitgelegd tijdens de les van morgen. 
 
+## Ontwerpen
+
+### layout 
+
+### breakdown profile card
+
 ## Bouwen 
 
 We zijn nog niet begonnen met echt bouwen, maar ik heb wel een aantal nieuwe technieken geleerd
