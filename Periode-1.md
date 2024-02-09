@@ -104,6 +104,20 @@ https://clever-teal-slippers.cyclic.app
 
 ## Testen 
 
+## code/design review
+
+Vrijdag 9-02
+
+### Lesley 
+
+
+
+### Koen
+
+### Sammie
+
+### Yujin 
+
 Door middel van ``` NPM start ``` kreeg je te zien hoe je pagina eruit zag. Op het begin dacht ik problemen te hebben met het linken van de CSS files, alleen bleek het te zijn dat mijn CSS gewoon nog niet goed geschreven was waardoor de pagina er een beetje frapant uitzag. Voor de rest ging alles goed.
 
 ### Evaluatie 
