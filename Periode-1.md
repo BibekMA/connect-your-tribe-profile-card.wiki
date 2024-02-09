@@ -29,6 +29,14 @@ Hier staat de breakdown schets van de profile card. Onderin staat welke kleur vo
 
 ## Bouwen 
 
+```JS
+   <img src= <%= avatar %> alt="">
+   <h1><%= name %></h1>
+   <h2><%= nickname %></h2>
+   <div></div>
+   <h3>Bio</h3>
+   <p><%= bio %></p>
+
 ```
 
 "id": 19,
