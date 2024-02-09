@@ -63,6 +63,15 @@ Hier heb ik mijn nodeJS geschreven.
 
 ```
 
+
+
+<img width="500" alt="Scherm­afbeelding 2024-02-09 om 09 41 12" src="https://github.com/BibekMA/connect-your-tribe-profile-card/assets/144009662/c4e0bdad-3fe2-488c-9952-79335bfffa74">
+
+<img width="500" alt="Scherm­afbeelding 2024-02-09 om 09 40 43" src="https://github.com/BibekMA/connect-your-tribe-profile-card/assets/144009662/796d7aa2-2c92-4020-96b2-dec788e34d41">
+
+<img width="500" alt="Scherm­afbeelding 2024-02-09 om 09 42 37" src="https://github.com/BibekMA/connect-your-tribe-profile-card/assets/144009662/6ebe205d-07e8-430e-946e-dc81a6e3e888">
+
+
 ### Terminal
 
 Om de terminal te openen heb je een schortcut in VS code. ``` Control ` ``` <br>
