@@ -29,6 +29,27 @@ Hier staat de breakdown schets van de profile card. Onderin staat welke kleur vo
 
 ## Bouwen 
 
+```
+
+"id": 19,
+"name": "Bibek",
+"prefix": "",
+"surname": "Mainali",
+"role": [
+"member"
+],
+"nickname": "",
+"github_handle": "",
+"website": "",
+"bio": "🫡",
+"avatar": "",
+"email": "",
+"phone_number": "",
+"squad_id": null,
+"custom": ""
+
+```
+
 We zijn nog niet begonnen met echt bouwen, maar ik heb wel een aantal nieuwe technieken geleerd
 
 ### Terminal
