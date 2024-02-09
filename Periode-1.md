@@ -29,6 +29,10 @@ Hier staat de breakdown schets van de profile card. Onderin staat welke kleur vo
 
 ## Bouwen 
 
+### NodeJS
+
+Hier heb ik mijn nodeJS geschreven.  
+
 ```JS
    <img src= <%= avatar %> alt="">
    <h1><%= name %></h1>
@@ -39,6 +43,7 @@ Hier staat de breakdown schets van de profile card. Onderin staat welke kleur vo
 
 ```
 
+```
 "id": 19,
 "name": "Bibek",
 "prefix": "",
