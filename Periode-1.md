@@ -63,8 +63,6 @@ Hier heb ik mijn nodeJS geschreven.
 
 ```
 
-We zijn nog niet begonnen met echt bouwen, maar ik heb wel een aantal nieuwe technieken geleerd
-
 ### Terminal
 
 Om de terminal te openen heb je een schortcut in VS code. ``` Control ` ``` <br>
