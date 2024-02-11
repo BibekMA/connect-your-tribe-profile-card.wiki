@@ -124,4 +124,12 @@ Door middel van ``` NPM start ``` kreeg je te zien hoe je pagina eruit zag. Op h
 
 We hebben heel wat informatie gekregen over Node.JS en het ziet er allemaal niet makkelijk uit, maar dit zelfde gevoel had ik ook aan het begin van het jaar toen ik HTML en CSS zag. Ik ben er daarom van overtuigd dat ik het uiteindelijk wel zal begrijpen, alleen zal dit vast niet makkelijk zijn 😣😄
 
+### handelt respectvol naar andere
 
+https://github.com/yujing-student/connect-your-tribe-profile-card/issues/6
+
+https://github.com/koeenm/connect-your-tribe-profile-card/issues/4
+
+https://github.com/SamaraFellaDina/connect-your-tribe-profile-card/issues/8
+
+https://github.com/TomDeeterink1/connect-your-tribe-profile-card/issues/6
