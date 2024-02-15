@@ -112,13 +112,18 @@ Vrijdag 9-02
 
 
 
-### Koen
+### Tom
+
+https://github.com/TomDeeterink1/connect-your-tribe-profile-card/issues/4
+https://github.com/TomDeeterink1/connect-your-tribe-profile-card/issues/3
 
 ### Sammie
 
 ### Yujin 
 
-Door middel van ``` NPM start ``` kreeg je te zien hoe je pagina eruit zag. Op het begin dacht ik problemen te hebben met het linken van de CSS files, alleen bleek het te zijn dat mijn CSS gewoon nog niet goed geschreven was waardoor de pagina er een beetje frapant uitzag. Voor de rest ging alles goed.
+https://github.com/yujing-student/connect-your-tribe-profile-card/issues/5
+https://github.com/yujing-student/connect-your-tribe-profile-card/issues/3
+
 
 ### Evaluatie 
 
